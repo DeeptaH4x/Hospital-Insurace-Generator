@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Submit Insurance Claim</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}">
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</head>
+<body>
+    <header>
+        <h1>📝 Submit Your Claim</h1>
+    </header>
+    <main>
+        <form method="POST" enctype="multipart/form-data">
+            <label for="name">Full Name:</label>
+            <input type="text" name="name" required>
+
+            <label for="age">Age:</label>
+            <input type="number" name="age" required>
+
+            <label for="ailment">Ailment:</label>
+            <input type="text" name="ailment" required>
+
+            <label for="insurance_id">Insurance ID:</label>
+            <input type="text" name="insurance_id" required>
+
+            <label for="documents">Upload Documents:</label>
+            <input type="file" name="documents" required>
+
+            <label for="aadhar">Aadhar Number:</label>
+            <input type="text" name="aadhar" required>
+
+            <label for="hospital">Hospital Name:</label>
+            <input type="text" name="hospital" required>
+
+            <button type="submit">Submit Claim</button>
+        </form>
+    </main>
+</body>
+</html>
